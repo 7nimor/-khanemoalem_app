@@ -3,20 +3,39 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-tapsell-mediation/legacy": "^1.4.0-alpha05",
+    "@react-native-tapsell-mediation/tapsell": "^1.4.0-alpha05",
+    "@react-navigation/native": "^7.5.3",
+    "@react-navigation/native-stack": "^7.21.2",
     "expo": "~58.1.1",
+    "expo-font": "~58.0.12",
+    "expo-linear-gradient": "~58.0.4",
+    "expo-linking": "~58.0.17",
+    "expo-splash-screen": "~58.0.15",
+    "expo-sqlite": "~58.0.18",
     "expo-status-bar": "~58.0.5",
+    "expo-system-ui": "~58.0.7",
     "react": "19.3.0",
-    "react-native": "0.88.1"
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.30.1"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
+    "sharp": "^0.35.6",
     "typescript": "~6.0.3"
   },
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web"
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "scrape": "node scripts/scrape-khanemoallem.js && node scripts/merge-blogsky.js",
+    "merge:blogsky": "node scripts/merge-blogsky.js",
+    "typecheck": "tsc --noEmit",
+    "prebuild": "expo prebuild --platform android",
+    "apk": "cd android && .\\gradlew.bat assembleRelease"
   },
   "private": true
 }
