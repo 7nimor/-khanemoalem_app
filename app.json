@@ -42,8 +42,12 @@
       ]
     ],
     "extra": {
-      "supportsRTL": true
-    }
+      "supportsRTL": true,
+      "eas": {
+        "projectId": "0944c838-e09b-4025-af44-4da7338e7f4a"
+      }
+    },
+    "owner": "79nimor"
   },
   "react-native-tapsell-mediation": {
     "TapsellMediationAppKey": "gnoceombdqgserrhkodkttgantpdhjhnqgmrbqfasitqdbdibmffbdersofqokttkdmbhq"
