@@ -1,0 +1,2 @@
+-keep class com.farsitel.bazaar.updater.** { *; }
+-keep interface com.farsitel.bazaar.** { *; }

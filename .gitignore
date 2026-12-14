@@ -38,6 +38,11 @@ yarn-error.*
 
 # generated native folders
 /ios
-/android
+
+android/.gradle/
+android/**/build/
+android/**/.cxx/
+android/local.properties
+android/app/debug.keystore
 
 credentials/
